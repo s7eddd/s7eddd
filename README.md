@@ -26,6 +26,7 @@ I care most about the unglamorous parts: monitoring, clean pipelines and good do
 |---|---|---|
 | [ML Monitoring and MLOps](https://github.com/s7eddd/ml-monitoring-mlops) | Monitors a model in production: data validation, drift detection (PSI, KS, Page Hinkley), alerts and champion vs challenger retraining. Cut the average monthly error by 42% compared with a model that was never retrained | Python, LightGBM, MLflow, SciPy |
 | [Customer Churn and Retention](https://github.com/s7eddd/customer-churn-retention) | Predicts which customers will leave, explains why with SHAP, recommends a next best action and estimates campaign profit. The targeted plan earned about 2x more than contacting everyone | Python, XGBoost, LightGBM, SHAP |
+| [RAG Document Assistant](https://github.com/s7eddd/rag-document-assistant) | Answers questions from documents with a source citation, and says "I don't know" when unsure. Finds the right passage in the top 3 for 91% of questions; the guardrail lifted overall accuracy from 35% to 57% on 8,600 test questions, half of them unanswerable | Python, BM25, scikit-learn, Streamlit |
 | [High Spender Prediction](https://github.com/s7eddd/machineLearningProject) | Predicts high spending customers with Logistic Regression and Random Forest, with feature engineering, tuning and SHAP explainability | Python, scikit-learn, SHAP |
 
 ## Certifications
